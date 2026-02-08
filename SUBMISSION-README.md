@@ -5,7 +5,6 @@
 - **Project Name**: TaskMasterAI
 - **Track**: OpenAI "Build the Superhuman AI Chief of Staff"
 - **GitHub**: [SohaibAamir28/TaskMasterAI](https://github.com/SohaibAamir28/TaskMasterAI)
-- **Live Demo**: [http://34.93.106.63](http://34.93.106.63)
 
 ## 💡 The Problem
 Organizational silos and information overload. Companies lose 20-30% of productivity to "noise"—unfiltered pings, duplicate tasks, and misaligned priorities.

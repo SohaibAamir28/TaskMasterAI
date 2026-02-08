@@ -9,7 +9,6 @@ Search engines organized the world’s information. Social media amplified it. B
 ## 📋 Submission Details
 - **Project Title**: Superhuman AI Chief of Staff
 - **Short Description**: A new intelligence layer that maps organizational knowledge, resolves conflicts, and ensures 100x more targeted communication using OpenAI GPT-4o.
-- **Live Project URL**: [http://34.93.106.63](http://34.93.106.63)
 - **GitHub Repository**: [https://github.com/SohaibAamir28/TaskMasterAI](https://github.com/SohaibAamir28/TaskMasterAI)
 
 ---

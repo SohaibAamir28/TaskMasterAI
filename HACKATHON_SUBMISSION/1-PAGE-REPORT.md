@@ -12,6 +12,5 @@
 Our project transforms the "Todo List" from a passive archive into a proactive strategic partner. In a 90-second demo, we prove that AI can reduce organizational "noise" by 30%, allowing teams to focus on high-value work.
 
 ## Submission Metadata
-- **URL**: [http://34.93.106.63](http://34.93.106.63)
 - **Repository**: SohaibAamir28/TaskMasterAI
 - **License**: MIT

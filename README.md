@@ -5,7 +5,6 @@
 
 [![Superhuman Chief of Staff](https://img.shields.io/badge/💬_Superhuman-Chief_of_Staff-059669?style=flat-square&labelColor=1a1a1a&color=059669)](HACKATHON_SUBMISSION/README.md)
 [![Hackathon](https://img.shields.io/badge/Global_AI-Hackathon_Submission-FF4500?style=flat-square&labelColor=1a1a1a&color=FF4500)](HACKATHON_SUBMISSION/README.md)
-[![Google Cloud](https://img.shields.io/badge/Google_Cloud-GKE-4285F4?style=flat-square&logo=google-cloud&logoColor=white&labelColor=1a1a1a)](http://34.93.106.63)
 [![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o-412991?style=flat-square&logo=openai&logoColor=white&labelColor=1a1a1a)](https://openai.com/)
 
 </div>
@@ -28,7 +27,6 @@ It evolves the concept of a "Todo List" into an "Organizational Operating System
 | **GitHub Repository** | [SohaibAamir28/TaskMasterAI](https://github.com/SohaibAamir28/TaskMasterAI) | 🟢 Public |
 | **Backend API (Local)** | [http://localhost:8000](http://localhost:8000) | 🟢 Online |
 | **API Documentation** | [http://localhost:8000/docs](http://localhost:8000/docs) | 🟢 Swagger |
-| **Production Demo** | [http://34.93.106.63](http://34.93.106.63) | 🚀 Live on GKE |
 
 ## 🛠️ Technology Stack
 
